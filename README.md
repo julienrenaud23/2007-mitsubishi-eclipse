@@ -62,7 +62,7 @@ Diagnosed and repaired a multitude of issues on a 2007 Mitsubishi Eclipse GS.
 - Fabricated a custom intake system
 - Cleared up space
 
-![engine right now](images/engine-bay-current-look.jpg)
+![engine right now](images/engine-bay-current.jpg)
 
 ## Exhaust Demonstration
 [Exhaust Test Run 23/12/2025](https://youtu.be/O8kDi44C744)
